@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="OSLC4Net_Core_Query_QueryUtils" data-uid="OSLC4Net.Core.Query.QueryUtils" class="text-break">
-Class QueryUtils  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L24"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class QueryUtils</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -152,11 +159,11 @@ Class QueryUtils  <a class="header-action link-secondary" title="View source" hr
 </h2>
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_InvertSelectedProperties_" data-uid="OSLC4Net.Core.Query.QueryUtils.InvertSelectedProperties*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_InvertSelectedProperties_" data-uid="OSLC4Net.Core.Query.QueryUtils.InvertSelectedProperties*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_InvertSelectedProperties_OSLC4Net_Core_Query_Properties_" data-uid="OSLC4Net.Core.Query.QueryUtils.InvertSelectedProperties(OSLC4Net.Core.Query.Properties)">
-  InvertSelectedProperties(Properties)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L217"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">InvertSelectedProperties(Properties)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L217"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Create a map representation of the Properties returned
@@ -206,11 +213,11 @@ the named property is to be output, without recursion</li>
 
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_ParseOrderBy_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseOrderBy*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_ParseOrderBy_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseOrderBy*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_ParseOrderBy_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseOrderBy(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  ParseOrderBy(string, IDictionary&lt;string, string&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L172"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseOrderBy(string, IDictionary&lt;string, string&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L172"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Parse a oslc.orderBy expression</p>
@@ -249,11 +256,11 @@ associated URLs</p>
 
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_ParsePrefixes_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParsePrefixes*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_ParsePrefixes_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParsePrefixes*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_ParsePrefixes_System_String_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParsePrefixes(System.String)">
-  ParsePrefixes(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L34"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParsePrefixes(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -285,11 +292,49 @@ associated URLs</p>
 
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_ParseSearchTerms_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSearchTerms*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_parseProperties_" data-uid="OSLC4Net.Core.Query.QueryUtils.parseProperties*" data-overload></a>
+
+  <h3 id="OSLC4Net_Core_Query_QueryUtils_parseProperties_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="OSLC4Net.Core.Query.QueryUtils.parseProperties(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
+    <span dir="auto">parseProperties(string, IDictionary&lt;string, string&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L140"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static PropertiesClause parseProperties(string propertiesExpression, IDictionary&lt;string, string&gt; prefixMap)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>propertiesExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>prefixMap</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="OSLC4Net.Core.Query.PropertiesClause.html">PropertiesClause</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="OSLC4Net_Core_Query_QueryUtils_ParseSearchTerms_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSearchTerms*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_ParseSearchTerms_System_String_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSearchTerms(System.String)">
-  ParseSearchTerms(string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L357"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseSearchTerms(string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L357"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -321,11 +366,11 @@ associated URLs</p>
 
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_ParseSelect_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSelect*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_ParseSelect_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSelect*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_ParseSelect_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseSelect(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  ParseSelect(string, IDictionary&lt;string, string&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L108"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseSelect(string, IDictionary&lt;string, string&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L108"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Parse a oslc.select expression</p>
@@ -365,11 +410,11 @@ associated URLs</p>
 
 
 
-  <a id="OSLC4Net_Core_Query_QueryUtils_ParseWhere_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseWhere*"></a>
+  <a id="OSLC4Net_Core_Query_QueryUtils_ParseWhere_" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseWhere*" data-overload></a>
 
   <h3 id="OSLC4Net_Core_Query_QueryUtils_ParseWhere_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="OSLC4Net.Core.Query.QueryUtils.ParseWhere(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  ParseWhere(string, IDictionary&lt;string, string&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L76"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">ParseWhere(string, IDictionary&lt;string, string&gt;)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L76"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -390,44 +435,6 @@ associated URLs</p>
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="OSLC4Net.Core.Query.WhereClause.html">WhereClause</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="OSLC4Net_Core_Query_QueryUtils_parseProperties_" data-uid="OSLC4Net.Core.Query.QueryUtils.parseProperties*"></a>
-
-  <h3 id="OSLC4Net_Core_Query_QueryUtils_parseProperties_System_String_System_Collections_Generic_IDictionary_System_String_System_String__" data-uid="OSLC4Net.Core.Query.QueryUtils.parseProperties(System.String,System.Collections.Generic.IDictionary{System.String,System.String})">
-  parseProperties(string, IDictionary&lt;string, string&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/OSLC/oslc4net/blob/main/OSLC4Net_SDK/OSLC4Net.Core.Query/QueryUtils.cs/#L140"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static PropertiesClause parseProperties(string propertiesExpression, IDictionary&lt;string, string&gt; prefixMap)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>propertiesExpression</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
-    <dd></dd>
-    <dt><code>prefixMap</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">IDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
-    <dd></dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="OSLC4Net.Core.Query.PropertiesClause.html">PropertiesClause</a></dt>
     <dd></dd>
   </dl>
 
